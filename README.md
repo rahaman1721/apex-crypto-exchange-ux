@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="Apex Crypto — Web3 &amp; DeFi Exchange" />
+</div>
+
 # ⚡ Apex Crypto — Next-Gen Web3 Exchange, DeFi & Multi-Chain Wallet Ecosystem
 
 <div align="center">
