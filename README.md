@@ -166,8 +166,7 @@ High-density trading terminal with customizable modular widgets, live order book
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#UIUXDesigner #DesignSystems #FinTech #Web3 #Figma #ProductDesign #380Screens #SingaporeJobs #DubaiJobs #UAEJobs #SaudiArabiaJobs #ChennaiJobs #MaduraiJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: UIUXDesigner, DesignSystems, FinTech, Web3, Figma, ProductDesign, 380Screens, SingaporeJobs, DubaiJobs, UAEJobs, SaudiArabiaJobs, ChennaiJobs, MaduraiJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
