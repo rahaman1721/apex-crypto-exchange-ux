@@ -1,0 +1,17 @@
+{
+  "product": "Apex Crypto Exchange & Web3 Wallet",
+  "theme": "dark-terminal",
+  "color": {
+    "backgroundTerminal": "#070B14",
+    "surfaceOrderBook": "#0F172A",
+    "bidGreen": "#00D26A",
+    "askRed": "#EF4444",
+    "brandViolet": "#7928CA",
+    "telemetryBlue": "#3B82F6",
+    "textPrimary": "#F8FAFC",
+    "textMuted": "#94A3B8"
+  },
+  "spacing": { "baseUnit": 4, "panelGap": 12, "tilePadding": 16 },
+  "typography": { "uiFont": "Inter", "numericTabularFont": "JetBrains Mono" },
+  "radius": { "panel": 12, "orderInput": 8, "chip": 999 }
+}
